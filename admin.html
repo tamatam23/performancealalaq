@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Portal Admin - Wisuda Ke-VI</title>
+    <meta name="description" content="Portal Admin Penerima Tamu Wisuda">
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #0d9488;
+            --secondary-color: #f0fdfa;
+            --accent-color: #115e59;
+            --danger-color: #e11d48;
+            --success-color: #16a34a;
+        }
+    }
+
+    @layer base {
+        body {
+            @apply bg-gray-50 text-gray-800 font-sans antialiased;
+        }
+    }
+
+    @layer components {
+        .btn {
+            @apply px-4 py-2 rounded-lg font-medium transition-colors flex items-center justify-center gap-2;
+        }
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white hover:bg-[var(--accent-color)];
+        }
+        .btn-outline {
+            @apply border-2 border-[var(--primary-color)] text-[var(--primary-color)] hover:bg-[var(--secondary-color)];
+        }
+        .btn-danger {
+            @apply bg-[var(--danger-color)] text-white hover:bg-rose-700;
+        }
+        .card {
+            @apply bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden;
+        }
+        .sidebar-item {
+            @apply flex items-center gap-3 px-4 py-3 rounded-lg text-gray-600 hover:bg-gray-50 hover:text-[var(--primary-color)] transition-colors cursor-pointer;
+        }
+        .sidebar-item.active {
+            @apply bg-[var(--secondary-color)] text-[var(--primary-color)] font-medium;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script src="https://unpkg.com/html5-qrcode"></script>
+    <script src="https://unpkg.com/xlsx/dist/xlsx.full.min.js"></script>
+    <script type="text/babel" src="components/AdminDashboard.js"></script>
+    <script type="text/babel" src="components/AdminStudents.js"></script>
+    <script type="text/babel" src="components/AdminScanQR.js"></script>
+    <script type="text/babel" src="components/AdminHistory.js"></script>
+    <script type="text/babel" src="components/AdminLayout.js"></script>
+    <script type="text/babel" src="admin-app.js"></script>
+</body>
+</html>

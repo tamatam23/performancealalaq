@@ -1,0 +1,81 @@
+[
+  {
+    "name": "users",
+    "fields": [
+      {
+        "name": "Nama",
+        "type": "text",
+        "description": "Nama Admin",
+        "options": null
+      },
+      {
+        "name": "Username",
+        "type": "text",
+        "description": "Login Username",
+        "options": null
+      },
+      {
+        "name": "Password",
+        "type": "text",
+        "description": "Login Password",
+        "options": null
+      },
+      {
+        "name": "Role",
+        "type": "text",
+        "description": "Role Akses",
+        "options": [
+          "Admin"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "siswa",
+    "fields": [
+      {
+        "name": "NamaSiswa",
+        "type": "text",
+        "description": "Nama Lengkap Siswa",
+        "options": null
+      },
+      {
+        "name": "Grade",
+        "type": "text",
+        "description": "Kelas Siswa",
+        "options": [
+          "6A",
+          "6B",
+          "6C"
+        ]
+      },
+      {
+        "name": "Pendamping",
+        "type": "number",
+        "description": "Jumlah Pendamping",
+        "options": null
+      },
+      {
+        "name": "QRID",
+        "type": "text",
+        "description": "ID QR Unik",
+        "options": null
+      },
+      {
+        "name": "QRImage",
+        "type": "text",
+        "description": "URL atau Data QR Code",
+        "options": null
+      },
+      {
+        "name": "StatusHadir",
+        "type": "text",
+        "description": "Status Kehadiran Saat Ini",
+        "options": [
+          "Belum Hadir",
+          "Hadir"
+        ]
+      }
+    ]
+  }
+]

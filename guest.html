@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Portal Tamu - Wisuda Ke-VI</title>
+    <meta name="description" content="Portal Tamu Undangan Wisuda Kelas 6 SD">
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #0d9488;
+            --secondary-color: #f0fdfa;
+            --accent-color: #115e59;
+            --danger-color: #e11d48;
+            --success-color: #16a34a;
+        }
+    }
+
+    @layer base {
+        body {
+            @apply bg-gray-50 text-gray-800 font-sans antialiased;
+        }
+    }
+
+    @layer components {
+        .btn {
+            @apply px-4 py-2 rounded-lg font-medium transition-colors flex items-center justify-center gap-2;
+        }
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white hover:bg-[var(--accent-color)];
+        }
+        .btn-outline {
+            @apply border-2 border-[var(--primary-color)] text-[var(--primary-color)] hover:bg-[var(--secondary-color)];
+        }
+        .card {
+            @apply bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/GuestPortal.js"></script>
+    <script type="text/babel" src="guest-app.js"></script>
+</body>
+</html>
